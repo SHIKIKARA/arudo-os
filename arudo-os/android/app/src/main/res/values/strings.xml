@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">ARUDO OS</string>
+    <string name="title_activity_main">ARUDO OS</string>
+    <string name="package_name">id.arudo.os</string>
+    <string name="custom_url_scheme">id.arudo.os</string>
+</resources>

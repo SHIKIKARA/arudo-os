@@ -1,0 +1,1 @@
+{ "identifier": "default", "windows": ["main"], "permissions": ["core:default", "opener:default", "dialog:default", "fs:allow-write-text-file"] }
